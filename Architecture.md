@@ -3,8 +3,11 @@
 
 ***
 
+### Summary and Reason
 We are creating an Android application and due to that our software project uses an Model-View-ViewModel (MVVM) architecture style [as recommended by the Android documentation itself](https://developer.android.com/jetpack/guide#recommended-app-arch). The value of this approach it that it separates the different concerns our application needs to handle in logical sections. This leads to an easier understanding of the application itself, and also makes testing much easier as different aspects of the app aren't coupled together.
+***
 
+### Description
 Starting from the top, a user of this application interacts with the application through the **UI** which is made up Activities and Fragments. Activities manage the organization of the UI and pages, while Fragments represent the actual visual display, and can work with other Android components for more more complex forms of visualization. When a user interacts with the UI, the UI then sends these interactions to a ViewModel.
 
 A **ViewModel** represent the underlying data needed for the any part of the UI. When it has data to show, it notifies the UI that there exists data to display. The UI keeps observation of this data through what is called LiveData. This ensures that when there is a change in the data, the UI changes accordingly to display the correct information. When the UI notifies a ViewModel of an action done by the user, the ViewModel handles all the business logic necessary to complete that action using the Repository.
