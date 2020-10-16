@@ -1,4 +1,4 @@
-## Diagram:
+### Diagram:
 ![Architecture](https://user-images.githubusercontent.com/31963426/96308278-17fd7480-0fd1-11eb-88b3-04d7405588f7.png)
 
 ***
