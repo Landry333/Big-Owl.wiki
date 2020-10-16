@@ -4,7 +4,7 @@
 ***
 
 ### Summary and Reason
-We are creating an Android application and due to that our software project uses an Model-View-ViewModel (MVVM) architecture style [as recommended by the Android documentation itself](https://developer.android.com/jetpack/guide#recommended-app-arch). The value of this approach it that it separates the different concerns our application needs to handle in logical sections. This leads to an easier understanding of the application itself, and also makes testing much easier as different aspects of the app aren't coupled together.
+We are creating an Android application and due to that our software project uses an Model-View-ViewModel (MVVM) architecture style [as recommended by the Android documentation itself](https://developer.android.com/jetpack/guide#recommended-app-arch). The value of this approach it that it separates the different concerns our application needs to handle into logical sections. This leads to an easier understanding of the application itself, and also makes testing much easier as different aspects of the app aren't coupled together.
 ***
 
 ### Description
