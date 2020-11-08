@@ -4,32 +4,26 @@ Here's the GIF for each of the user story features.
 <img src="https://user-images.githubusercontent.com/46039521/98461259-cb90f900-2178-11eb-857a-ab84b3adb808.gif" height="600" />
 <br>
 
-LogInLogOut:
-<br>
+### LogInLogOut: [US-#9](https://github.com/Landry333/Big-Owl/issues/9):
 <img src="https://user-images.githubusercontent.com/46039521/98461044-1e69b100-2177-11eb-853f-1e0707f5b966.gif" height="600" />
 <br>
 
-InviteFromPhoneTest:
-<br>
+### InviteFromPhoneTest: [US-#43](https://github.com/Landry333/Big-Owl/issues/43):
 <img src="https://user-images.githubusercontent.com/46039521/98461272-dcda0580-2178-11eb-8c0a-0476063e1ac3.gif" height="600" />
 <br>
 
-InviteFromContactTest:
-<br>
+### InviteFromContactTest: [US-#43](https://github.com/Landry333/Big-Owl/issues/43):
 <img src="https://user-images.githubusercontent.com/46039521/98461176-05153480-2178-11eb-9265-0affc66b0b34.gif" height="600" />
 <br>
 
-SendSMSInvitationTest:
-<br>
+### SendSMSInvitationTest: [US-#53](https://github.com/Landry333/Big-Owl/issues/53):
 <img src="https://user-images.githubusercontent.com/46039521/98461280-ea8f8b00-2178-11eb-835d-d555df6577b6.gif" height="600" />
 <br>
 
-MonitoringGroupTest:
-<br>
+### MonitoringGroupTest+RemoveMonitoredUsersTest: [US-#55](https://github.com/Landry333/Big-Owl/issues/55) [US-#8](https://github.com/Landry333/Big-Owl/issues/8):
 <img src="https://user-images.githubusercontent.com/46039521/98461284-ec594e80-2178-11eb-8dcf-c6a904116f00.gif" height="600" />
 <br>
 
-SupervisedGroupTest:
-<br>
+### SupervisedGroupTest: [US-#56](https://github.com/Landry333/Big-Owl/issues/56):
 <img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
 <br>
