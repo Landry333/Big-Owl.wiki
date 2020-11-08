@@ -1,4 +1,4 @@
-Here's the GIF for each of the user story features.
+Here's the GIF for each of the User Story features.
 
 ### Registration: [US-#1](https://github.com/Landry333/Big-Owl/issues/1):
 <img src="https://user-images.githubusercontent.com/46039521/98461259-cb90f900-2178-11eb-857a-ab84b3adb808.gif" height="600" />
