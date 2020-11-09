@@ -10,6 +10,6 @@
 ## Package viewModel:
 ![image](https://user-images.githubusercontent.com/35667311/98499585-f41c0000-2217-11eb-9db4-74c2d5c848cf.png)
 
-Package activity:
+## Package activity:
 ![image](https://user-images.githubusercontent.com/35667311/98499594-faaa7780-2217-11eb-9441-72a3b1400dd8.png)
 
