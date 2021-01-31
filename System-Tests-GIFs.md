@@ -29,17 +29,17 @@ Here's the GIF for each of the User Story features.
 <br>
 
 ### setSchedule: [US-#](https://github.com/Landry333/Big-Owl/issues/):
-<img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
+<img src="https://user-images.githubusercontent.com/46039521/106379467-42a1ec00-637a-11eb-9ca6-039f640c5ba1.gif" height="600" />
 <br>
 
 ### SeeSchedule: [US-#](https://github.com/Landry333/Big-Owl/issues/):
-<img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
+<img src="https://user-images.githubusercontent.com/46039521/106379472-459cdc80-637a-11eb-82ab-59bd1eec492c.gif" height="600" />
 <br>
 
 ### editProfile+HomeButton: [US-#](https://github.com/Landry333/Big-Owl/issues/):
-<img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
+<img src="https://user-images.githubusercontent.com/46039521/106379474-4766a000-637a-11eb-8cdb-c2aed4a91f42.gif" height="600" />
 <br>
 
 ### SendSuperviseRequest: [US-#56](https://github.com/Landry333/Big-Owl/issues/56):
-<img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
+<img src="https://user-images.githubusercontent.com/46039521/106379470-45044600-637a-11eb-94bc-2f9ac5a21caf.gif" height="600" />
 <br>
