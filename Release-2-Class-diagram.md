@@ -1,6 +1,9 @@
 # Overview:
 ![image](https://user-images.githubusercontent.com/35667311/106366724-ebfdc900-630b-11eb-90d7-1c22ed05de7a.png)
 
+## Relationship between Repository and View Model:
+![image](https://user-images.githubusercontent.com/35667311/106371647-d9e45080-6334-11eb-9edf-812f7423206d.png)
+
 ## Package activity:
 ![image](https://user-images.githubusercontent.com/35667311/106366737-ff109900-630b-11eb-8d20-a4d3b7e28539.png)
 
