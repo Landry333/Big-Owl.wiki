@@ -8,7 +8,7 @@
 ![image](https://user-images.githubusercontent.com/35667311/106401568-d1eae600-63f2-11eb-8faa-74937206ef2f.png)
 
 ## Package view model:
-![image](https://user-images.githubusercontent.com/35667311/106366742-09329780-630c-11eb-84d4-c37599e7bf80.png)
+![image](https://user-images.githubusercontent.com/35667311/106401613-08c0fc00-63f3-11eb-8aa8-389323561ae4.png)
 
 ## Package model:
 ![image](https://user-images.githubusercontent.com/35667311/106401581-dd3e1180-63f2-11eb-8996-b96100c76725.png)
