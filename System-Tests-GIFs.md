@@ -32,7 +32,7 @@ Here's the GIF for each of the User Story features.
 <img src="https://user-images.githubusercontent.com/46039521/106379467-42a1ec00-637a-11eb-9ca6-039f640c5ba1.gif" height="600" />
 <br>
 
-### SeeSchedule: [US-#31-#37](https://github.com/Landry333/Big-Owl/issues/31)(https://github.com/Landry333/Big-Owl/issues/37):
+### SeeSchedule: [US-#31](https://github.com/Landry333/Big-Owl/issues/31)[US-#37](https://github.com/Landry333/Big-Owl/issues/37):
 <img src="https://user-images.githubusercontent.com/46039521/106379472-459cdc80-637a-11eb-82ab-59bd1eec492c.gif" height="600" />
 <br>
 
