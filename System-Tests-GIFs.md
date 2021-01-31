@@ -29,6 +29,10 @@ Here's the GIF for each of the User Story features.
 <img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
 <br>
 
+
+***
+
+
 # Release 2
 
 ### setSchedule: [US-#30](https://github.com/Landry333/Big-Owl/issues/30):
