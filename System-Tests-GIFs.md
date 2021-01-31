@@ -27,3 +27,19 @@ Here's the GIF for each of the User Story features.
 ### SupervisedGroup: [US-#56](https://github.com/Landry333/Big-Owl/issues/56):
 <img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
 <br>
+
+### setSchedule: [US-#](https://github.com/Landry333/Big-Owl/issues/):
+<img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
+<br>
+
+### SeeSchedule: [US-#](https://github.com/Landry333/Big-Owl/issues/):
+<img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
+<br>
+
+### editProfile+HomeButton: [US-#](https://github.com/Landry333/Big-Owl/issues/):
+<img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
+<br>
+
+### SendSuperviseRequest: [US-#56](https://github.com/Landry333/Big-Owl/issues/56):
+<img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
+<br>
