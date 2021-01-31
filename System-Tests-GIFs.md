@@ -1,6 +1,6 @@
 Here's the GIF for each of the User Story features.
 
-#Release 1
+# Release 1
 ### Registration: [US-#1](https://github.com/Landry333/Big-Owl/issues/1):
 <img src="https://user-images.githubusercontent.com/46039521/98461259-cb90f900-2178-11eb-857a-ab84b3adb808.gif" height="600" />
 <br>
@@ -29,7 +29,7 @@ Here's the GIF for each of the User Story features.
 <img src="https://user-images.githubusercontent.com/46039521/98461283-ebc0b800-2178-11eb-95a7-75a638b780cc.gif" height="600" />
 <br>
 
-#Release 2
+# Release 2
 
 ### setSchedule: [US-#30](https://github.com/Landry333/Big-Owl/issues/30):
 <img src="https://user-images.githubusercontent.com/46039521/106379467-42a1ec00-637a-11eb-9ca6-039f640c5ba1.gif" height="600" />
