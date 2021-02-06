@@ -1,6 +1,9 @@
 # Overview:
 ![image](https://user-images.githubusercontent.com/35667311/98499562-dea6d600-2217-11eb-82c4-1691f6d1d81d.png)
 
+## Simplified Repository + ViewModel diagram:
+![image](https://user-images.githubusercontent.com/31963426/107108614-46fd5780-6807-11eb-889a-d4280072c65e.png)
+
 ## Package model:
 ![image](https://user-images.githubusercontent.com/35667311/98499575-e9fa0180-2217-11eb-8a9c-bd50b96595aa.png)
 
