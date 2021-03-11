@@ -1,10 +1,16 @@
 # Sign up
 
 ![signup_1](https://user-images.githubusercontent.com/23643192/110731304-12a6fd80-81f0-11eb-8d5f-e00a19cdc73c.png)
+
+When you open the app, you'll be greeted with this screen. Here, you can click on the bottom text "Don't have an account? Sign up" for signing up. 
 ***
 ![signup_2](https://user-images.githubusercontent.com/23643192/110731311-13d82a80-81f0-11eb-8728-413f9011bdf9.png)
+
+In the sign up page, you must fill in all the fields as shown in the image.
 ***
 ![signup_3](https://user-images.githubusercontent.com/23643192/110731313-15095780-81f0-11eb-8979-f18145fc658c.png)
+
+After clicking on the sign up button, you'll create an account and be logged in into that account.
 ***
 
 # Editing profile
