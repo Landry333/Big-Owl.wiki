@@ -91,56 +91,102 @@ After you sent the SMS, the receiver must create an account on the app, and then
 # Supervised Group Option
 
 ![supervised_group_1](https://user-images.githubusercontent.com/23643192/110734143-33be1d00-81f5-11eb-90df-b3082ecd51db.png)
+
+You can access the group in which you are being supervised by clicking on "Supervised Group" button in the home page.
 ***
 ![supervised_group_2](https://user-images.githubusercontent.com/23643192/110734145-33be1d00-81f5-11eb-9c83-a5a2d25e4fdb.png)
+
+Here, you'll be able to select/see a group in which you are being supervised.
 ***
 
 ## Viewing Schedules
 
 ![viewing_schedules_1](https://user-images.githubusercontent.com/23643192/110734146-3456b380-81f5-11eb-9ccb-f244d460f8be.png)
+
+After you've selected a group from the supervised group list (the screen shown right above), you can click on the "Schedules" button to check your schedules. 
 ***
 ![viewing_schedules_2](https://user-images.githubusercontent.com/23643192/110734147-3456b380-81f5-11eb-96f2-9a62e1bc2406.png)
+
+After you've clicked on the button, you'll see a list of all your schedules as shown in the picture.
 ***
 
 ## Accepting/Denying Schedules
 
 ![schedule_decision_1](https://user-images.githubusercontent.com/23643192/110734140-33258680-81f5-11eb-8bf8-b55b9114cd0b.png)
+
+When you click on a particular schedule, you'll be able to reject/accept it. This means that you're warning the "supervisor" (owner of the group) that you're either attending or not attending the meeting/schedule.
 ***
 ![schedule_decision_2](https://user-images.githubusercontent.com/23643192/110734141-33258680-81f5-11eb-9d59-34a2bfdd069f.png)
+
+If you clicked accept, this is how it looks like.
+
+Note: You can accept a schedule after it is rejected, but you can only do this after a minute has passed. This is done to prevent spamming the database with calls.
 ***
 ![schedule_decision_3](https://user-images.githubusercontent.com/23643192/110734142-33be1d00-81f5-11eb-91ae-7653bf6459f9.png)
+
+If you clicked reject, this is how it looks like.
+
+Note: You can accept a schedule after it is rejected, but you can only do this after a minute has passed. This is done to prevent spamming the database with calls.
 ***
 
 # Monitoring Group Option
 
 ![monitoring_group_pre](https://user-images.githubusercontent.com/23643192/110733607-42f09b00-81f4-11eb-8df9-0f8c7b03f425.png)
+
+To check the group that you are monitoring and the users within the group, click on the "monitoring group" button.
 ***
 ![monitoring_group](https://user-images.githubusercontent.com/23643192/110733599-3f5d1400-81f4-11eb-93f2-279ab1f68efa.png)
+
+Here, you'll see the list of users in your group, the name of your group, and a button to set schedules.
 ***
 
 ## Setting Schedule for users
 
 ![set_schedule_1](https://user-images.githubusercontent.com/23643192/110733610-42f09b00-81f4-11eb-96bb-cc2cbeedf62c.png)
+
+After you've clicked on the "set schedule" button shown in the previous image, you'll be greeted with this page.
 ***
 ![set_schedule_2](https://user-images.githubusercontent.com/23643192/110733611-43893180-81f4-11eb-8a84-f965b41dc9bd.png)
+
+You can start filling the schedule by adding a title to it.
 ***
 ![set_schedule_3](https://user-images.githubusercontent.com/23643192/110733613-43893180-81f4-11eb-9447-7e7f4194dfb0.png)
+
+Next, you'll be able to select the group to assign a schedule to. 
 ***
 ![set_schedule_4](https://user-images.githubusercontent.com/23643192/110733615-43893180-81f4-11eb-870c-4c9a565d5d5c.png)
+
+Next, you can select the users within the group, and assign them the schedule.  
 ***
 ![set_schedule_5](https://user-images.githubusercontent.com/23643192/110733616-43893180-81f4-11eb-91d0-386c00ae6d85.png)
+
+As you can see, you can select the specific users that will be assigned the schedule.
 ***
 ![set_schedule_6](https://user-images.githubusercontent.com/23643192/110733617-4421c800-81f4-11eb-9cb3-b539db5f86f0.png)
+
+Next, we can set the time and date of the schedule. In this example, we will change the end date and end time.
 ***
 ![set_schedule_7](https://user-images.githubusercontent.com/23643192/110733618-4421c800-81f4-11eb-9558-5ae30ca91e45.png)
+
+Here, you can select the end date of the schedule.
 ***
 ![set_schedule_8](https://user-images.githubusercontent.com/23643192/110733619-4421c800-81f4-11eb-830f-c1d67205b372.png)
+
+Here, you can set the time of the schedule. There's also an option to type in the time if the clock UI is a little complicated to use.
 ***
 ![set_schedule_9](https://user-images.githubusercontent.com/23643192/110733622-44ba5e80-81f4-11eb-9689-2687fabe4b32.png)
+
+This is the alternative way to set the time.
 ***
 ![set_schedule_10](https://user-images.githubusercontent.com/23643192/110733623-44ba5e80-81f4-11eb-9194-8270ff7f511b.png)
+
+Next, we can set a location by click on the location button.
 ***
 ![set_schedule_11](https://user-images.githubusercontent.com/23643192/110733624-44ba5e80-81f4-11eb-87e8-1128f7687b77.png)
+
+You can search for a specific or a broad location in which the schedule/meeting will be located.
 ***
 ![set_schedule_12](https://user-images.githubusercontent.com/23643192/110733626-4552f500-81f4-11eb-99ac-4aafc53cd9eb.png)
+
+You are done. You can send the schedules by click on the "set schedule" button.
 ***
