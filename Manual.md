@@ -44,8 +44,27 @@
 ***
 
 # Supervised Group Option
+
+![supervised_group_1](https://user-images.githubusercontent.com/23643192/110734143-33be1d00-81f5-11eb-90df-b3082ecd51db.png)
+***
+![supervised_group_2](https://user-images.githubusercontent.com/23643192/110734145-33be1d00-81f5-11eb-9c83-a5a2d25e4fdb.png)
+***
+
 ## Viewing Schedules
+
+![viewing_schedules_1](https://user-images.githubusercontent.com/23643192/110734146-3456b380-81f5-11eb-9ccb-f244d460f8be.png)
+***
+![viewing_schedules_2](https://user-images.githubusercontent.com/23643192/110734147-3456b380-81f5-11eb-96f2-9a62e1bc2406.png)
+***
+
 ## Accepting/Denying Schedules
+
+![schedule_decision_1](https://user-images.githubusercontent.com/23643192/110734140-33258680-81f5-11eb-8bf8-b55b9114cd0b.png)
+***
+![schedule_decision_2](https://user-images.githubusercontent.com/23643192/110734141-33258680-81f5-11eb-9d59-34a2bfdd069f.png)
+***
+![schedule_decision_3](https://user-images.githubusercontent.com/23643192/110734142-33be1d00-81f5-11eb-91ae-7653bf6459f9.png)
+***
 
 # Monitoring Group Option
 
