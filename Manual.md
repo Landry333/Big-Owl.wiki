@@ -1,15 +1,15 @@
 Table of content
 
-1. https://github.com/Landry333/Big-Owl/wiki/Manual#sign-up
-2. https://github.com/Landry333/Big-Owl/wiki/Manual#editing-profile
-3. https://github.com/Landry333/Big-Owl/wiki/Manual#adding-users-to-group
-    1. https://github.com/Landry333/Big-Owl/wiki/Manual#invite-from-contact
-    2. https://github.com/Landry333/Big-Owl/wiki/Manual#invite-by-phone-number
-4. https://github.com/Landry333/Big-Owl/wiki/Manual#supervised-group-option
-    1. https://github.com/Landry333/Big-Owl/wiki/Manual#viewing-schedules
-    2. https://github.com/Landry333/Big-Owl/wiki/Manual#acceptingdenying-schedules
-5. https://github.com/Landry333/Big-Owl/wiki/Manual#monitoring-group-option
-    1. https://github.com/Landry333/Big-Owl/wiki/Manual#setting-schedule-for-users
+1. [Sign up](https://github.com/Landry333/Big-Owl/wiki/Manual#sign-up)
+2. [Editing Profile](https://github.com/Landry333/Big-Owl/wiki/Manual#editing-profile)
+3. [Adding Users to Group](https://github.com/Landry333/Big-Owl/wiki/Manual#adding-users-to-group)
+    1. [Invite from Contact](https://github.com/Landry333/Big-Owl/wiki/Manual#invite-from-contact)
+    2. [Invite by Phone Number](https://github.com/Landry333/Big-Owl/wiki/Manual#invite-by-phone-number)
+4. [Supervised Group Option](https://github.com/Landry333/Big-Owl/wiki/Manual#supervised-group-option)
+    1. [Viewing Schedules](https://github.com/Landry333/Big-Owl/wiki/Manual#viewing-schedules)
+    2. [Accepting/Denying Schedules](https://github.com/Landry333/Big-Owl/wiki/Manual#acceptingdenying-schedules)
+5. [Monitoring Group Option](https://github.com/Landry333/Big-Owl/wiki/Manual#monitoring-group-option)
+    1. [Setting Schedules for Users](https://github.com/Landry333/Big-Owl/wiki/Manual#setting-schedule-for-users)
 
 ***
 
