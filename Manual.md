@@ -1,32 +1,22 @@
 # Sign up
 
 ![signup_1](https://user-images.githubusercontent.com/23643192/110731304-12a6fd80-81f0-11eb-8d5f-e00a19cdc73c.png)
-
 ***
-
 ![signup_2](https://user-images.githubusercontent.com/23643192/110731311-13d82a80-81f0-11eb-8728-413f9011bdf9.png)
-
 ***
-
 ![signup_3](https://user-images.githubusercontent.com/23643192/110731313-15095780-81f0-11eb-8979-f18145fc658c.png)
-
 ***
 
 # Editing profile
 
 ![edit_profile_1](https://user-images.githubusercontent.com/23643192/110731483-60236a80-81f0-11eb-838f-8e453b854b87.png)
-
 ***
 ![edit_profile_2](https://user-images.githubusercontent.com/23643192/110731484-60bc0100-81f0-11eb-853e-d8009feccab0.png)
-
 ***
 ![edit_profile_3](https://user-images.githubusercontent.com/23643192/110731486-60bc0100-81f0-11eb-93a2-daef7ef09bb8.png)
-
 ***
 ![edit_profile_4](https://user-images.githubusercontent.com/23643192/110731487-60bc0100-81f0-11eb-99a3-b4cdd2891514.png)
-
 ***
-
 
 # Adding users to group
 ## Invite from contact
@@ -37,4 +27,35 @@
 ## Accepting/Denying Schedules
 
 # Monitoring Group Option
+
+![monitoring_group_pre](https://user-images.githubusercontent.com/23643192/110733607-42f09b00-81f4-11eb-8df9-0f8c7b03f425.png)
+***
+![monitoring_group](https://user-images.githubusercontent.com/23643192/110733599-3f5d1400-81f4-11eb-93f2-279ab1f68efa.png)
+***
+
 ## Setting Schedule for users
+
+![set_schedule_1](https://user-images.githubusercontent.com/23643192/110733610-42f09b00-81f4-11eb-96bb-cc2cbeedf62c.png)
+***
+![set_schedule_2](https://user-images.githubusercontent.com/23643192/110733611-43893180-81f4-11eb-8a84-f965b41dc9bd.png)
+***
+![set_schedule_3](https://user-images.githubusercontent.com/23643192/110733613-43893180-81f4-11eb-9447-7e7f4194dfb0.png)
+***
+![set_schedule_4](https://user-images.githubusercontent.com/23643192/110733615-43893180-81f4-11eb-870c-4c9a565d5d5c.png)
+***
+![set_schedule_5](https://user-images.githubusercontent.com/23643192/110733616-43893180-81f4-11eb-91d0-386c00ae6d85.png)
+***
+![set_schedule_6](https://user-images.githubusercontent.com/23643192/110733617-4421c800-81f4-11eb-9cb3-b539db5f86f0.png)
+***
+![set_schedule_7](https://user-images.githubusercontent.com/23643192/110733618-4421c800-81f4-11eb-9558-5ae30ca91e45.png)
+***
+![set_schedule_8](https://user-images.githubusercontent.com/23643192/110733619-4421c800-81f4-11eb-830f-c1d67205b372.png)
+***
+![set_schedule_9](https://user-images.githubusercontent.com/23643192/110733622-44ba5e80-81f4-11eb-9689-2687fabe4b32.png)
+***
+![set_schedule_10](https://user-images.githubusercontent.com/23643192/110733623-44ba5e80-81f4-11eb-9194-8270ff7f511b.png)
+***
+![set_schedule_11](https://user-images.githubusercontent.com/23643192/110733624-44ba5e80-81f4-11eb-87e8-1128f7687b77.png)
+***
+![set_schedule_12](https://user-images.githubusercontent.com/23643192/110733626-4552f500-81f4-11eb-99ac-4aafc53cd9eb.png)
+***
