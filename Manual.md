@@ -1,12 +1,15 @@
 Table of content
 
 1. https://github.com/Landry333/Big-Owl/wiki/Manual#sign-up
-2. 
-2. 
-2. 
-2. 
-2. 
-
+2. https://github.com/Landry333/Big-Owl/wiki/Manual#editing-profile
+3. https://github.com/Landry333/Big-Owl/wiki/Manual#adding-users-to-group
+3.1. https://github.com/Landry333/Big-Owl/wiki/Manual#invite-from-contact
+3.2. https://github.com/Landry333/Big-Owl/wiki/Manual#invite-by-phone-number
+4. https://github.com/Landry333/Big-Owl/wiki/Manual#supervised-group-option
+4.1. https://github.com/Landry333/Big-Owl/wiki/Manual#viewing-schedules
+4.2. https://github.com/Landry333/Big-Owl/wiki/Manual#acceptingdenying-schedules
+5. https://github.com/Landry333/Big-Owl/wiki/Manual#monitoring-group-option
+5.1. https://github.com/Landry333/Big-Owl/wiki/Manual#setting-schedule-for-users
 
 ***
 
