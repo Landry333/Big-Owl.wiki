@@ -31,37 +31,61 @@ After clicking on the sign up button, you'll create an account and be logged in 
 # Editing profile
 
 ![edit_profile_1](https://user-images.githubusercontent.com/23643192/110731483-60236a80-81f0-11eb-838f-8e453b854b87.png)
+
+To edit your profile, click on the top left button and select "Edit Profile".
 ***
 ![edit_profile_2](https://user-images.githubusercontent.com/23643192/110731484-60bc0100-81f0-11eb-853e-d8009feccab0.png)
+
+You will shown a screen where you can edit your first name, last name, phone number, and profile picture. We only support image URLs for now.
 ***
 ![edit_profile_3](https://user-images.githubusercontent.com/23643192/110731486-60bc0100-81f0-11eb-93a2-daef7ef09bb8.png)
+
+In this example, we will change the profile picture by adding an image URL.
 ***
 ![edit_profile_4](https://user-images.githubusercontent.com/23643192/110731487-60bc0100-81f0-11eb-99a3-b4cdd2891514.png)
+
+Now, we have a profile picture.
 ***
 
 # Adding users to group
 
 ![adding_user_1](https://user-images.githubusercontent.com/23643192/110734017-fbb6da00-81f4-11eb-8bb8-d3eb82ab17d2.png)
+
+First, we click on the "Add Users" button on the home page.
 ***
 ![adding_user_2](https://user-images.githubusercontent.com/23643192/110734020-fc4f7080-81f4-11eb-8ca6-5b4c2888a7b0.png)
+
+Then, we can select one of the two different ways to add users to a group. 
 ***
 
 ## Invite from contact
 
 ![invite_by_contact_1](https://user-images.githubusercontent.com/23643192/110734021-fc4f7080-81f4-11eb-80cb-cc171b719f0b.png)
+
+If we clicked on adding users from contacts, the app will use the contacts stored in the phone, and display the different contacts that are candidates for being added to your group.
 ***
 ![invite_by_contact_2](https://user-images.githubusercontent.com/23643192/110734023-fc4f7080-81f4-11eb-9242-f3af48d9b217.png)
+
+If the user doesn't have an account for the app, you can send an SMS to invite this person to download the app.
 ***
 ![invite_by_contact_3](https://user-images.githubusercontent.com/23643192/110734024-fce80700-81f4-11eb-90db-fed6d55d73be.png)
+
+After you sent the SMS, the receiver must create an account on the app, and then you'll be able to add them to your group.
 ***
 
 ## Invite by phone number
 
 ![invite_by_phone_1](https://user-images.githubusercontent.com/23643192/110734027-fce80700-81f4-11eb-8d4c-abaed8d1aea6.png)
+
+You can also search/add a user by their phone number.
 ***
 ![invite_by_phone_2](https://user-images.githubusercontent.com/23643192/110734028-fce80700-81f4-11eb-9388-2dc01867d420.png)
+
+If the user doesn't have an account for the app, you can send an SMS to invite this person to download the app.
 ***
 ![invite_by_phone_3](https://user-images.githubusercontent.com/23643192/110734029-fd809d80-81f4-11eb-87df-f4d82cb91765.png)
+
+After you sent the SMS, the receiver must create an account on the app, and then you'll be able to add them to your group.
 ***
 
 # Supervised Group Option
