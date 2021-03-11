@@ -19,8 +19,29 @@
 ***
 
 # Adding users to group
+
+![adding_user_1](https://user-images.githubusercontent.com/23643192/110734017-fbb6da00-81f4-11eb-8bb8-d3eb82ab17d2.png)
+***
+![adding_user_2](https://user-images.githubusercontent.com/23643192/110734020-fc4f7080-81f4-11eb-8ca6-5b4c2888a7b0.png)
+***
+
 ## Invite from contact
+
+![invite_by_contact_1](https://user-images.githubusercontent.com/23643192/110734021-fc4f7080-81f4-11eb-80cb-cc171b719f0b.png)
+***
+![invite_by_contact_2](https://user-images.githubusercontent.com/23643192/110734023-fc4f7080-81f4-11eb-9242-f3af48d9b217.png)
+***
+![invite_by_contact_3](https://user-images.githubusercontent.com/23643192/110734024-fce80700-81f4-11eb-90db-fed6d55d73be.png)
+***
+
 ## Invite by phone number
+
+![invite_by_phone_1](https://user-images.githubusercontent.com/23643192/110734027-fce80700-81f4-11eb-8d4c-abaed8d1aea6.png)
+***
+![invite_by_phone_2](https://user-images.githubusercontent.com/23643192/110734028-fce80700-81f4-11eb-9388-2dc01867d420.png)
+***
+![invite_by_phone_3](https://user-images.githubusercontent.com/23643192/110734029-fd809d80-81f4-11eb-87df-f4d82cb91765.png)
+***
 
 # Supervised Group Option
 ## Viewing Schedules
