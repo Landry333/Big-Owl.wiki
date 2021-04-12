@@ -58,7 +58,7 @@ Here's the GIF for each of the User Story features.
 # Release 3
 
 ### FingerprintLogin: [US-#13](https://github.com/Landry333/Big-Owl/issues/13):
-<img src="https://user-images.githubusercontent.com/46039521/114339926-6aed5a00-9b24-11eb-9321-e5b152be707c.gif" height="600" />
+<img src="https://user-images.githubusercontent.com/46039521/114340776-4d20f480-9b26-11eb-8407-c1c5d9833c59.gif" height="600" />
 <br>
 
 ### ViewScheduleResponses&Report: [US-#25](https://github.com/Landry333/Big-Owl/issues/25) [US-#66](https://github.com/Landry333/Big-Owl/issues/66):
