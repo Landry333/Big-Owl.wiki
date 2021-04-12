@@ -50,3 +50,38 @@ Here's the GIF for each of the User Story features.
 ### SendSuperviseRequest: [US-#51](https://github.com/Landry333/Big-Owl/issues/51) [US-#73](https://github.com/Landry333/Big-Owl/issues/73):
 <img src="https://user-images.githubusercontent.com/46039521/106379470-45044600-637a-11eb-94bc-2f9ac5a21caf.gif" height="600" />
 <br>
+
+
+***
+
+
+# Release 3
+
+### FingerprintLogin: [US-#13](https://github.com/Landry333/Big-Owl/issues/13):
+<img src="https://user-images.githubusercontent.com/46039521/114339926-6aed5a00-9b24-11eb-9321-e5b152be707c.gif" height="600" />
+<br>
+
+### ViewScheduleResponses&Report: [US-#25](https://github.com/Landry333/Big-Owl/issues/25) [US-#66](https://github.com/Landry333/Big-Owl/issues/66):
+<img src="https://user-images.githubusercontent.com/46039521/114340187-febf2600-9b24-11eb-975d-e41faa9202d4.gif" height="600" />
+<br>
+
+### newScheduleNotification: [US-#32](https://github.com/Landry333/Big-Owl/issues/32):
+<img src="https://user-images.githubusercontent.com/46039521/114340233-20b8a880-9b25-11eb-8620-1e860ad383f4.gif" height="600" />
+<br>
+
+### ScheduleCreationConfirmation: [US-#38](https://github.com/Landry333/Big-Owl/issues/38):
+<img src="https://user-images.githubusercontent.com/46039521/114340505-b3594780-9b25-11eb-9ad9-e4d3d95e8e61.gif" height="600" />
+<br>
+
+### RespondToAttendanceSupervision: [US-#52](https://github.com/Landry333/Big-Owl/issues/52):
+<img src="https://user-images.githubusercontent.com/46039521/114340602-f5828900-9b25-11eb-8456-e747fc434c58.gif" height="600" />
+<br>
+
+### ReadUserManual: [US-#213](https://github.com/Landry333/Big-Owl/issues/213):
+<img src="https://user-images.githubusercontent.com/46039521/114340604-f5828900-9b25-11eb-81d3-f57ec1f1f9c2.gif" height="600" />
+<br>
+
+### RestrictedAccessIfEmptyGroup: [US-#214](https://github.com/Landry333/Big-Owl/issues/214):
+<img src="https://user-images.githubusercontent.com/46039521/114340605-f61b1f80-9b25-11eb-982a-2b07fd5c19d0.gif" height="600" />
+<br>
+
